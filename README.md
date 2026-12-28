@@ -71,6 +71,8 @@
 - 《스레드엔 공식같은건 없다》 · [래피드](https://www.latpeed.com/products/XanJY)
 - 《윤자동님을 따라했더니 n원 벌었습니다》 · [래피드](https://www.latpeed.com/products/fQMXV)
 - 《내가 클로드코드를 쓰는 법》 · [래피드](https://www.latpeed.com/products/Ywytr)
+- 《월 1,100원짜리 AI 직원 — 하룻밤 설치 기록》 · [래피드](https://www.latpeed.com/products/iABkq)
+- 《희귀병으로 두 손을 못 쓰는 남자가 한 달 만에 유튜브 영상 239개를 만든 방법》 · [래피드](https://www.latpeed.com/products/jNlsf)
 - 《일본어 몰라도 3초 만에 번역 가능한 만능 프롬프트》 · [크몽](https://kmong.com/gig/718260)
 
 <details>
